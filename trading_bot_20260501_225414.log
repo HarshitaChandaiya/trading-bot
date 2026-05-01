@@ -1,0 +1,2 @@
+2026-05-02T04:24:14Z | INFO     | trading_bot | Logging initialised — file: C:\Users\Harshita\Downloads\trading_bot\trading_bot\logs\trading_bot_20260501_225414.log
+2026-05-02T04:24:14Z | DEBUG    | trading_bot | CLI arguments: {'api_key': '3B1cTzNh8ynRDD4I4rjsazP9TIt5y7Wzw836TqfEJtHpVCmwfz78OeU5Wd8bC5ja', 'api_secret': 'J7BKSGESRMEwAZLqoLv8VZkGu0YTe513YUh9hZ9GL2wqsdtdIlqK9Wt5RP2aMstV', 'symbol': 'BTCUSDT', 'side': 'BUY', 'order_type': 'MARKET', 'quantity': '0.001', 'price': None, 'stop_price': None, 'log_level': 'INFO', 'dry_run': True}
